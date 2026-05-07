@@ -1,0 +1,630 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-03T12:50:54.081829",
+    "time_range": {
+      "start": "2026-05-02T12:50:42.243300+00:00",
+      "end": "2026-05-03T12:49:15.843300+00:00"
+    },
+    "total_logs": 1000
+  },
+  "summary": {
+    "response_time": {
+      "count": 1000,
+      "mean": 0.6187449999999999,
+      "p50": 0.554,
+      "p90": 1.3931,
+      "p95": 1.5873999999999997,
+      "p99": 1.9411,
+      "min": 0.051,
+      "max": 2.175
+    },
+    "errors": {
+      "total_errors": 63,
+      "total_requests": 1000,
+      "error_rate": 0.063
+    },
+    "root_causes": {
+      "total": 11,
+      "by_severity": {
+        "high": 8,
+        "medium": 3,
+        "low": 0
+      }
+    }
+  },
+  "overall_stats": {
+    "response_time": {
+      "min": 0.051,
+      "max": 2.175,
+      "mean": 0.6187449999999999,
+      "p50": 0.554,
+      "p90": 1.3931,
+      "p95": 1.5873999999999997,
+      "p99": 1.9411,
+      "count": 1000
+    },
+    "db_time": {
+      "min": 0.0,
+      "max": 1.468,
+      "mean": 0.29512099999999997,
+      "p50": 0.136,
+      "p90": 0.9117000000000002,
+      "p95": 1.1152999999999997,
+      "p99": 1.40603,
+      "count": 1000
+    },
+    "upstream_time": {
+      "min": 0.02,
+      "max": 0.999,
+      "mean": 0.198167,
+      "p50": 0.086,
+      "p90": 0.668,
+      "p95": 0.744,
+      "p99": 0.9150999999999999,
+      "count": 1000
+    }
+  },
+  "api_stats": {
+    "/api/users": {
+      "path": "/api/users",
+      "total_requests": 143,
+      "error_count": 0,
+      "error_rate": 0.0,
+      "response_time_stats": {
+        "min": 0.053,
+        "max": 0.199,
+        "mean": 0.12144755244755243,
+        "p50": 0.12,
+        "p90": 0.1808,
+        "p95": 0.1877,
+        "p99": 0.19474000000000005,
+        "count": 143
+      },
+      "db_time_stats": {
+        "min": 0.02,
+        "max": 0.08,
+        "mean": 0.049062937062937066,
+        "p50": 0.049,
+        "p90": 0.072,
+        "p95": 0.07690000000000001,
+        "p99": 0.07858000000000001,
+        "count": 143
+      },
+      "upstream_time_stats": {
+        "min": 0.02,
+        "max": 0.05,
+        "mean": 0.03579020979020979,
+        "p50": 0.036,
+        "p90": 0.047,
+        "p95": 0.048,
+        "p99": 0.049,
+        "count": 143
+      },
+      "cache_hit_count": 120,
+      "cache_miss_count": 23,
+      "cache_hit_rate": 0.8391608391608392
+    },
+    "/api/users/{id}": {
+      "path": "/api/users/{id}",
+      "total_requests": 143,
+      "error_count": 0,
+      "error_rate": 0.0,
+      "response_time_stats": {
+        "min": 0.051,
+        "max": 0.2,
+        "mean": 0.12630769230769232,
+        "p50": 0.126,
+        "p90": 0.19039999999999999,
+        "p95": 0.19390000000000002,
+        "p99": 0.19874000000000006,
+        "count": 143
+      },
+      "db_time_stats": {
+        "min": 0.02,
+        "max": 0.078,
+        "mean": 0.04702797202797203,
+        "p50": 0.05,
+        "p90": 0.07,
+        "p95": 0.0729,
+        "p99": 0.07758000000000001,
+        "count": 143
+      },
+      "upstream_time_stats": {
+        "min": 0.02,
+        "max": 0.05,
+        "mean": 0.034902097902097896,
+        "p50": 0.035,
+        "p90": 0.046,
+        "p95": 0.049,
+        "p99": 0.05,
+        "count": 143
+      },
+      "cache_hit_count": 126,
+      "cache_miss_count": 17,
+      "cache_hit_rate": 0.8811188811188811
+    },
+    "/api/orders": {
+      "path": "/api/orders",
+      "total_requests": 143,
+      "error_count": 0,
+      "error_rate": 0.0,
+      "response_time_stats": {
+        "min": 0.24,
+        "max": 1.726,
+        "mean": 0.9517202797202795,
+        "p50": 1.064,
+        "p90": 1.55,
+        "p95": 1.6146000000000003,
+        "p99": 1.6556000000000002,
+        "count": 143
+      },
+      "db_time_stats": {
+        "min": 0.108,
+        "max": 1.468,
+        "mean": 0.7737552447552447,
+        "p50": 0.838,
+        "p90": 1.3684,
+        "p95": 1.4256,
+        "p99": 1.4608600000000003,
+        "count": 143
+      },
+      "upstream_time_stats": {
+        "min": 0.051,
+        "max": 0.1,
+        "mean": 0.07352447552447552,
+        "p50": 0.074,
+        "p90": 0.093,
+        "p95": 0.09590000000000001,
+        "p99": 0.09958000000000002,
+        "count": 143
+      },
+      "cache_hit_count": 128,
+      "cache_miss_count": 15,
+      "cache_hit_rate": 0.8951048951048951
+    },
+    "/api/orders/{id}": {
+      "path": "/api/orders/{id}",
+      "total_requests": 143,
+      "error_count": 0,
+      "error_rate": 0.0,
+      "response_time_stats": {
+        "min": 0.052,
+        "max": 0.782,
+        "mean": 0.48425174825174827,
+        "p50": 0.559,
+        "p90": 0.71,
+        "p95": 0.738,
+        "p99": 0.7727000000000002,
+        "count": 143
+      },
+      "db_time_stats": {
+        "min": 0.0,
+        "max": 0.6,
+        "mean": 0.34591608391608386,
+        "p50": 0.422,
+        "p90": 0.5556000000000001,
+        "p95": 0.5729,
+        "p99": 0.5913200000000001,
+        "count": 143
+      },
+      "upstream_time_stats": {
+        "min": 0.05,
+        "max": 0.099,
+        "mean": 0.07400699300699301,
+        "p50": 0.074,
+        "p90": 0.0938,
+        "p95": 0.097,
+        "p99": 0.099,
+        "count": 143
+      },
+      "cache_hit_count": 34,
+      "cache_miss_count": 109,
+      "cache_hit_rate": 0.23776223776223776
+    },
+    "/api/products": {
+      "path": "/api/products",
+      "total_requests": 143,
+      "error_count": 0,
+      "error_rate": 0.0,
+      "response_time_stats": {
+        "min": 0.623,
+        "max": 1.082,
+        "mean": 0.8657132867132868,
+        "p50": 0.881,
+        "p90": 1.009,
+        "p95": 1.039,
+        "p99": 1.0647600000000004,
+        "count": 143
+      },
+      "db_time_stats": {
+        "min": 0.102,
+        "max": 0.198,
+        "mean": 0.15173426573426574,
+        "p50": 0.151,
+        "p90": 0.1908,
+        "p95": 0.193,
+        "p99": 0.19674000000000005,
+        "count": 143
+      },
+      "upstream_time_stats": {
+        "min": 0.401,
+        "max": 0.797,
+        "mean": 0.617013986013986,
+        "p50": 0.645,
+        "p90": 0.755,
+        "p95": 0.771,
+        "p99": 0.7855800000000001,
+        "count": 143
+      },
+      "cache_hit_count": 136,
+      "cache_miss_count": 7,
+      "cache_hit_rate": 0.951048951048951
+    },
+    "/api/payments": {
+      "path": "/api/payments",
+      "total_requests": 143,
+      "error_count": 47,
+      "error_rate": 0.32867132867132864,
+      "response_time_stats": {
+        "min": 0.103,
+        "max": 1.954,
+        "mean": 0.5733426573426573,
+        "p50": 0.25,
+        "p90": 1.5588,
+        "p95": 1.7515,
+        "p99": 1.9468,
+        "count": 143
+      },
+      "db_time_stats": {
+        "min": 0.051,
+        "max": 0.15,
+        "mean": 0.099013986013986,
+        "p50": 0.1,
+        "p90": 0.1378,
+        "p95": 0.1438,
+        "p99": 0.14716,
+        "count": 143
+      },
+      "upstream_time_stats": {
+        "min": 0.101,
+        "max": 0.2,
+        "mean": 0.14292307692307693,
+        "p50": 0.138,
+        "p90": 0.1858,
+        "p95": 0.19390000000000002,
+        "p99": 0.198,
+        "count": 143
+      },
+      "cache_hit_count": 0,
+      "cache_miss_count": 143,
+      "cache_hit_rate": 0.0
+    },
+    "/api/search": {
+      "path": "/api/search",
+      "total_requests": 142,
+      "error_count": 16,
+      "error_rate": 0.11267605633802817,
+      "response_time_stats": {
+        "min": 0.53,
+        "max": 2.175,
+        "mean": 1.2125845070422536,
+        "p50": 1.234,
+        "p90": 1.8043000000000002,
+        "p95": 1.9884999999999995,
+        "p99": 2.16418,
+        "count": 142
+      },
+      "db_time_stats": {
+        "min": 0.203,
+        "max": 1.195,
+        "mean": 0.6014788732394366,
+        "p50": 0.395,
+        "p90": 1.0501,
+        "p95": 1.1315999999999997,
+        "p99": 1.18577,
+        "count": 142
+      },
+      "upstream_time_stats": {
+        "min": 0.1,
+        "max": 0.999,
+        "mean": 0.41049295774647887,
+        "p50": 0.1895,
+        "p90": 0.8589,
+        "p95": 0.93785,
+        "p99": 0.99121,
+        "count": 142
+      },
+      "cache_hit_count": 17,
+      "cache_miss_count": 125,
+      "cache_hit_rate": 0.11971830985915492
+    }
+  },
+  "error_analysis": {
+    "total_errors": 63,
+    "total_requests": 1000,
+    "error_rate": 0.063,
+    "status_code_distribution": {
+      "401": 13,
+      "503": 11,
+      "400": 10,
+      "504": 3,
+      "500": 19,
+      "502": 7
+    },
+    "error_by_api": {
+      "/api/payments": 47,
+      "/api/search": 16
+    }
+  },
+  "root_causes": [
+    {
+      "category": "Database",
+      "severity": "high",
+      "description": "接口 /api/orders 数据库查询缓慢",
+      "evidence": {
+        "p50_db_time": 0.838,
+        "p90_db_time": 1.368,
+        "p99_db_time": 1.461,
+        "max_db_time": 1.468,
+        "slow_query_count": 97,
+        "threshold": 0.5
+      },
+      "affected_traces": [
+        "bdee962a",
+        "73c8e7df",
+        "7253c805",
+        "07a1c2c0",
+        "c2440c13",
+        "2e188ba7",
+        "3d2b495b",
+        "4c7c842d",
+        "dd32e2cf",
+        "3b349032"
+      ]
+    },
+    {
+      "category": "Database",
+      "severity": "medium",
+      "description": "接口 /api/orders/{id} 数据库查询缓慢",
+      "evidence": {
+        "p50_db_time": 0.422,
+        "p90_db_time": 0.556,
+        "p99_db_time": 0.591,
+        "max_db_time": 0.6,
+        "slow_query_count": 38,
+        "threshold": 0.5
+      },
+      "affected_traces": [
+        "b060d6c9",
+        "547087ba",
+        "75840241",
+        "9b023077",
+        "1c9c5611",
+        "c07109d6",
+        "6b5c1472",
+        "ee26ec2d",
+        "ffb4bec9",
+        "ab9b9e40"
+      ]
+    },
+    {
+      "category": "Database",
+      "severity": "high",
+      "description": "接口 /api/search 数据库查询缓慢",
+      "evidence": {
+        "p50_db_time": 0.395,
+        "p90_db_time": 1.05,
+        "p99_db_time": 1.186,
+        "max_db_time": 1.195,
+        "slow_query_count": 69,
+        "threshold": 0.5
+      },
+      "affected_traces": [
+        "682eb22d",
+        "c848eaf9",
+        "8ac34e7b",
+        "c696466b",
+        "423e1d2d",
+        "b44d4a00",
+        "09958d28",
+        "3d78e827",
+        "94c53609",
+        "5a4f35d0"
+      ]
+    },
+    {
+      "category": "Cache",
+      "severity": "medium",
+      "description": "接口 /api/orders/{id} 缓存命中率过低",
+      "evidence": {
+        "cache_hit_rate": 0.238,
+        "cache_hit_count": 34,
+        "cache_miss_count": 109,
+        "threshold": 0.3
+      },
+      "affected_traces": [
+        "b060d6c9",
+        "4871493b",
+        "86209736",
+        "d71e9567",
+        "1d52b29f",
+        "1ee9f6e8",
+        "547087ba",
+        "7a0ff125",
+        "09a48cee",
+        "3b1ea2e1"
+      ]
+    },
+    {
+      "category": "Cache",
+      "severity": "high",
+      "description": "接口 /api/orders/{id} 缓存未命中导致响应时间显著增加",
+      "evidence": {
+        "avg_response_with_cache": 0.092,
+        "avg_response_without_cache": 0.607,
+        "performance_impact": 6.57
+      },
+      "affected_traces": [
+        "b060d6c9",
+        "4871493b",
+        "86209736",
+        "d71e9567",
+        "1d52b29f",
+        "1ee9f6e8",
+        "547087ba",
+        "7a0ff125",
+        "09a48cee",
+        "3b1ea2e1"
+      ]
+    },
+    {
+      "category": "Cache",
+      "severity": "high",
+      "description": "接口 /api/payments 缓存命中率过低",
+      "evidence": {
+        "cache_hit_rate": 0.0,
+        "cache_hit_count": 0,
+        "cache_miss_count": 143,
+        "threshold": 0.3
+      },
+      "affected_traces": [
+        "dc9df803",
+        "fa674308",
+        "a75da01e",
+        "f940bfc4",
+        "422c2930",
+        "5fa7ace2",
+        "03475599",
+        "58ec1bd4",
+        "99bc9eb3",
+        "04fc880e"
+      ]
+    },
+    {
+      "category": "Cache",
+      "severity": "high",
+      "description": "接口 /api/search 缓存命中率过低",
+      "evidence": {
+        "cache_hit_rate": 0.12,
+        "cache_hit_count": 17,
+        "cache_miss_count": 125,
+        "threshold": 0.3
+      },
+      "affected_traces": [
+        "682eb22d",
+        "0bd231dc",
+        "8ac34e7b",
+        "c696466b",
+        "ded90fa0",
+        "0935c86b",
+        "b60ecbc8",
+        "423e1d2d",
+        "456ff058",
+        "124c990a"
+      ]
+    },
+    {
+      "category": "Upstream",
+      "severity": "high",
+      "description": "接口 /api/products 上游服务调用缓慢",
+      "evidence": {
+        "p50_upstream_time": 0.645,
+        "p90_upstream_time": 0.755,
+        "p99_upstream_time": 0.786,
+        "max_upstream_time": 0.797,
+        "upstream_time_ratio": 0.75,
+        "threshold": 0.3
+      },
+      "affected_traces": [
+        "b5ca053a",
+        "cd753a89",
+        "3894a29a",
+        "cc3ada15",
+        "ebe4ca0d",
+        "4aee5200",
+        "b9807db8",
+        "023aae1e",
+        "4eb68a07",
+        "bb02b0ca"
+      ]
+    },
+    {
+      "category": "Upstream",
+      "severity": "medium",
+      "description": "接口 /api/search 上游服务调用缓慢",
+      "evidence": {
+        "p50_upstream_time": 0.19,
+        "p90_upstream_time": 0.859,
+        "p99_upstream_time": 0.991,
+        "max_upstream_time": 0.999,
+        "upstream_time_ratio": 0.48,
+        "threshold": 0.3
+      },
+      "affected_traces": [
+        "8ac34e7b",
+        "0935c86b",
+        "b60ecbc8",
+        "423e1d2d",
+        "456ff058",
+        "124c990a",
+        "b60e3504",
+        "b44d4a00",
+        "90881d5b",
+        "3d78e827"
+      ]
+    },
+    {
+      "category": "Combined",
+      "severity": "high",
+      "description": "接口 /api/orders/{id} 存在多个性能问题",
+      "evidence": {
+        "issues": [
+          "数据库慢",
+          "缓存命中率低"
+        ],
+        "total_issues": 2,
+        "response_time_p90": 0.71,
+        "response_time_p99": 0.773
+      },
+      "affected_traces": [
+        "b060d6c9",
+        "4871493b",
+        "86209736",
+        "d71e9567",
+        "1d52b29f",
+        "1ee9f6e8",
+        "547087ba",
+        "7a0ff125",
+        "09a48cee",
+        "3b1ea2e1"
+      ]
+    },
+    {
+      "category": "Combined",
+      "severity": "high",
+      "description": "接口 /api/search 存在多个性能问题",
+      "evidence": {
+        "issues": [
+          "数据库慢",
+          "缓存命中率低",
+          "上游服务慢"
+        ],
+        "total_issues": 3,
+        "response_time_p90": 1.804,
+        "response_time_p99": 2.164
+      },
+      "affected_traces": [
+        "682eb22d",
+        "0bd231dc",
+        "c848eaf9",
+        "8ac34e7b",
+        "c696466b",
+        "ded90fa0",
+        "0935c86b",
+        "b60ecbc8",
+        "423e1d2d",
+        "456ff058"
+      ]
+    }
+  ]
+}

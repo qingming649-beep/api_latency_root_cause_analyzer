@@ -1,0 +1,162 @@
+[
+  {
+    "path": "/api/user",
+    "status_code": 200,
+    "response_time": 0.1,
+    "db_time": 0.05,
+    "cache_hit": true,
+    "upstream_time": 0.03,
+    "timestamp": "2026-05-03T10:00:00Z",
+    "trace_id": "trace001"
+  },
+  {
+    "path": "/api/user",
+    "status_code": 200,
+    "response_time": 0.15,
+    "db_time": 0.08,
+    "cache_hit": true,
+    "upstream_time": 0.04,
+    "timestamp": "2026-05-03T10:00:01Z",
+    "trace_id": "trace002"
+  },
+  {
+    "path": "/api/user",
+    "status_code": 200,
+    "response_time": 0.2,
+    "db_time": 0.1,
+    "cache_hit": false,
+    "upstream_time": 0.05,
+    "timestamp": "2026-05-03T10:00:02Z",
+    "trace_id": "trace003"
+  },
+  {
+    "path": "/api/user",
+    "status_code": 500,
+    "response_time": 0.5,
+    "db_time": 0.2,
+    "cache_hit": false,
+    "upstream_time": 0.1,
+    "timestamp": "2026-05-03T10:00:03Z",
+    "trace_id": "trace004"
+  },
+  {
+    "path": "/api/db_slow",
+    "status_code": 200,
+    "response_time": 0.8,
+    "db_time": 0.6,
+    "cache_hit": true,
+    "upstream_time": 0.05,
+    "timestamp": "2026-05-03T10:00:04Z",
+    "trace_id": "trace005"
+  },
+  {
+    "path": "/api/db_slow",
+    "status_code": 200,
+    "response_time": 1.2,
+    "db_time": 0.9,
+    "cache_hit": true,
+    "upstream_time": 0.08,
+    "timestamp": "2026-05-03T10:00:05Z",
+    "trace_id": "trace006"
+  },
+  {
+    "path": "/api/db_slow",
+    "status_code": 200,
+    "response_time": 1.5,
+    "db_time": 1.2,
+    "cache_hit": true,
+    "upstream_time": 0.1,
+    "timestamp": "2026-05-03T10:00:06Z",
+    "trace_id": "trace007"
+  },
+  {
+    "path": "/api/cache_miss",
+    "status_code": 200,
+    "response_time": 0.2,
+    "db_time": 0.1,
+    "cache_hit": false,
+    "upstream_time": 0.05,
+    "timestamp": "2026-05-03T10:00:07Z",
+    "trace_id": "trace008"
+  },
+  {
+    "path": "/api/cache_miss",
+    "status_code": 200,
+    "response_time": 0.25,
+    "db_time": 0.12,
+    "cache_hit": false,
+    "upstream_time": 0.06,
+    "timestamp": "2026-05-03T10:00:08Z",
+    "trace_id": "trace009"
+  },
+  {
+    "path": "/api/cache_miss",
+    "status_code": 200,
+    "response_time": 0.15,
+    "db_time": 0.0,
+    "cache_hit": true,
+    "upstream_time": 0.05,
+    "timestamp": "2026-05-03T10:00:09Z",
+    "trace_id": "trace010"
+  },
+  {
+    "path": "/api/cache_miss",
+    "status_code": 200,
+    "response_time": 0.22,
+    "db_time": 0.11,
+    "cache_hit": false,
+    "upstream_time": 0.055,
+    "timestamp": "2026-05-03T10:00:09.5Z",
+    "trace_id": "trace010b"
+  },
+  {
+    "path": "/api/upstream_slow",
+    "status_code": 200,
+    "response_time": 0.7,
+    "db_time": 0.1,
+    "cache_hit": true,
+    "upstream_time": 0.5,
+    "timestamp": "2026-05-03T10:00:10Z",
+    "trace_id": "trace011"
+  },
+  {
+    "path": "/api/upstream_slow",
+    "status_code": 200,
+    "response_time": 0.8,
+    "db_time": 0.1,
+    "cache_hit": true,
+    "upstream_time": 0.6,
+    "timestamp": "2026-05-03T10:00:11Z",
+    "trace_id": "trace012"
+  },
+  {
+    "path": "/api/normal",
+    "status_code": 200,
+    "response_time": 0.1,
+    "db_time": 0.03,
+    "cache_hit": true,
+    "upstream_time": 0.02,
+    "timestamp": "2026-05-03T10:00:12Z",
+    "trace_id": "trace013"
+  },
+  {
+    "path": "/api/normal",
+    "status_code": 200,
+    "response_time": 0.12,
+    "db_time": 0.04,
+    "cache_hit": true,
+    "upstream_time": 0.02,
+    "timestamp": "2026-05-03T10:00:13Z",
+    "trace_id": "trace014"
+  },
+  {
+    "path": "/api/normal",
+    "status_code": 200,
+    "response_time": 0.08,
+    "db_time": 0.02,
+    "cache_hit": true,
+    "upstream_time": 0.01,
+    "timestamp": "2026-05-03T10:00:14Z",
+    "trace_id": "trace015"
+  }
+]
